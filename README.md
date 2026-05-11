@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**moneesh2601d/moneesh2601d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 GitHub Stats
 
-Here are some ideas to get you started:
+![](https://github-readme-stats.vercel.app/api?username=moneesh2601d&theme=tokyonight&show_icons=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![](https://github-readme-streak-stats.herokuapp.com/?user=moneesh2601d&theme=tokyonight)
+
+---
+
+## 🏆 Codeforces Stats
+
+<img src="https://codeforces-readme-stats.vercel.app/api/card?username=Pikachu9d" />
+
+---
+
+## 💻 LeetCode Stats
+
+<img src="https://leetcard.jacoblin.cool/Pikachu9d?theme=dark&font=Nunito&ext=heatmap" />
+
